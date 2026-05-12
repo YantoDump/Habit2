@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "112963704056",
+    "firebase_url": "https://habit2-yayaya-default-rtdb.firebaseio.com",
+    "project_id": "habit2-yayaya",
+    "storage_bucket": "habit2-yayaya.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:112963704056:android:6cd91694cdd29d9d8d170d",
+        "android_client_info": {
+          "package_name": "com.contoh.habit2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrDr9vKLFu0Ty5lbIKOlRtVvauy815Ba8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
